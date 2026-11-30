@@ -35,7 +35,7 @@ const salonDetails = [
   {
     n: "01",
     title: "Location",
-    text: "The location of your salon is given after an appointment is booked.",
+    text: "40411 N 69th Pl, Cave Creek, AZ 85331, United States.",
   },
   {
     n: "02",

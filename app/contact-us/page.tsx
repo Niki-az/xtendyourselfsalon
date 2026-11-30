@@ -54,9 +54,8 @@ export default function ContactPage() {
             Find Us in Cave Creek
           </h2>
           <p className="mt-6 text-white">
-            Ready to book? Call or text to reserve your private appointment. Once
-            confirmed, the location will be sent to you. Have a quick question? Send it
-            below and we&rsquo;ll get back to you.
+            Ready to book? Call or text to reserve your private appointment. Have a
+            quick question? Send it below and we&rsquo;ll get back to you.
           </p>
           <div className="mt-6 flex flex-wrap items-center justify-center gap-x-10 gap-y-2">
             <a
@@ -74,6 +73,14 @@ export default function ContactPage() {
               <span className="font-semibold">CALL:</span> 480-207-9996
             </a>
           </div>
+          <a
+            href="https://maps.google.com/?q=40411+N+69th+Pl,+Cave+Creek,+AZ+85331"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-4 block font-semibold hover:text-cream-light"
+          >
+            40411 N 69th Pl, Cave Creek, AZ 85331, United States
+          </a>
 
           <h2 className="mt-16 font-script text-5xl sm:text-6xl">Send a Message</h2>
 

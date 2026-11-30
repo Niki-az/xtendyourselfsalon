@@ -64,8 +64,10 @@ const localBusinessSchema = {
   areaServed: `${BUSINESS.addressLocality}, ${BUSINESS.addressRegion}`,
   address: {
     "@type": "PostalAddress",
+    streetAddress: BUSINESS.streetAddress,
     addressLocality: BUSINESS.addressLocality,
     addressRegion: BUSINESS.addressRegion,
+    postalCode: BUSINESS.postalCode,
     addressCountry: BUSINESS.addressCountry,
   },
   sameAs: [BUSINESS.instagram, BUSINESS.facebook],

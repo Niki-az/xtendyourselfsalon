@@ -106,7 +106,14 @@ export default function Footer() {
           </nav>
 
           <div className="border-l border-white/20 pl-6 text-sm tracking-wide uppercase">
-            <p>Cave Creek, AZ</p>
+            <a
+              href="https://maps.google.com/?q=40411+N+69th+Pl,+Cave+Creek,+AZ+85331"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="block hover:text-white/70"
+            >
+              40411 N 69th Pl, Cave Creek, AZ 85331
+            </a>
             <p>By Appointment Only</p>
           </div>
         </div>
