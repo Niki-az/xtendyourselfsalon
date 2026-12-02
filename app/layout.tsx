@@ -1,11 +1,14 @@
 import type { Metadata } from "next";
 import { Raleway, Playfair_Display, Poppins } from "next/font/google";
 import localFont from "next/font/local";
+import { GoogleTagManager } from "@next/third-parties/google";
 import "./globals.css";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import Analytics from "@/components/Analytics";
 import { BUSINESS, SITE_URL } from "@/lib/site";
+
+const GTM_ID = "GTM-NP64VHP8";
 
 const raleway = Raleway({
   variable: "--font-raleway",
@@ -80,7 +83,16 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${raleway.variable} ${playfair.variable} ${poppins.variable} ${wildLove.variable} antialiased`}
     >
+      <GoogleTagManager gtmId={GTM_ID} />
       <body className="min-h-screen flex flex-col bg-white font-body text-ink">
+        <noscript>
+          <iframe
+            src={`https://www.googletagmanager.com/ns.html?id=${GTM_ID}`}
+            height="0"
+            width="0"
+            style={{ display: "none", visibility: "hidden" }}
+          />
+        </noscript>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}

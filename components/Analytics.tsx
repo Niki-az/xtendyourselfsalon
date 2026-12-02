@@ -2,12 +2,12 @@
 
 import Script from "next/script";
 import { useEffect } from "react";
+import { sendGTMEvent } from "@next/third-parties/google";
 
 const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
 
 declare global {
   interface Window {
-    dataLayer?: unknown[];
     gtag?: (...args: unknown[]) => void;
   }
 }
@@ -20,8 +20,8 @@ export default function Analytics() {
       if (!eventName) return;
       if (typeof window.gtag === "function") {
         window.gtag("event", eventName);
-      } else if (Array.isArray(window.dataLayer)) {
-        window.dataLayer.push({ event: eventName });
+      } else {
+        sendGTMEvent({ event: eventName });
       }
     };
     document.addEventListener("click", onClick);
