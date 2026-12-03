@@ -61,12 +61,12 @@ export default function ReviewsCarousel() {
         </Link>
       </div>
 
-      <div className="relative mx-auto mt-10 flex max-w-3xl items-center justify-center gap-2 px-2 sm:gap-6 sm:px-6">
+      <div className="relative mx-auto mt-10 flex max-w-3xl items-start justify-center gap-2 px-2 sm:items-center sm:gap-6 sm:px-6">
         <button
           type="button"
           aria-label="Previous review"
           onClick={() => swiperRef.current?.slidePrev()}
-          className="shrink-0 self-center rounded-full p-3 text-white drop-shadow-[0_1px_6px_rgba(0,0,0,0.45)] transition hover:scale-110 hover:text-cream-light cursor-pointer"
+          className="mt-1 shrink-0 rounded-full p-3 text-white drop-shadow-[0_1px_6px_rgba(0,0,0,0.45)] transition hover:scale-110 hover:text-cream-light cursor-pointer sm:mt-0 sm:self-center"
         >
           <ChevronLeft className="h-9 w-9 sm:h-11 sm:w-11" strokeWidth={2.25} />
         </button>
@@ -97,7 +97,7 @@ export default function ReviewsCarousel() {
           type="button"
           aria-label="Next review"
           onClick={() => swiperRef.current?.slideNext()}
-          className="shrink-0 self-center rounded-full p-3 text-white drop-shadow-[0_1px_6px_rgba(0,0,0,0.45)] transition hover:scale-110 hover:text-cream-light cursor-pointer"
+          className="mt-1 shrink-0 rounded-full p-3 text-white drop-shadow-[0_1px_6px_rgba(0,0,0,0.45)] transition hover:scale-110 hover:text-cream-light cursor-pointer sm:mt-0 sm:self-center"
         >
           <ChevronRight className="h-9 w-9 sm:h-11 sm:w-11" strokeWidth={2.25} />
         </button>

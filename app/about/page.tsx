@@ -52,11 +52,11 @@ export default function AboutPage() {
           alt={altFor("chatgpt_image_sep_21_2026_04_06_20_pm.png")}
           fill
           sizes="100vw"
-          className="object-cover"
+          className="object-cover object-[20%_center] lg:object-center"
           fetchPriority="high"
           loading="eager"
         />
-        <div className="absolute inset-0 bg-terracotta/30" />
+        <div className="absolute inset-0 bg-black/45 lg:bg-terracotta/30" />
         <div className="relative w-full max-w-4xl px-6 text-left md:ml-[34%] lg:ml-[46%]">
           <h1 className="font-heading-alt text-5xl font-light tracking-wide whitespace-nowrap uppercase sm:text-[150px]">
             Meet Niki

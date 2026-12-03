@@ -108,18 +108,8 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="relative overflow-hidden bg-terracotta-dark lg:flex lg:h-[calc(100vh-84px)] lg:min-h-[640px] lg:items-center">
-        <div className="relative h-80 w-full sm:h-[28rem] lg:absolute lg:inset-y-0 lg:left-0 lg:h-full lg:w-[58%]">
-          <Image
-            src={img("pexels-cottonbro-3993311.jpg")}
-            alt={altFor("pexels-cottonbro-3993311.jpg")}
-            fill
-            sizes="(min-width: 1024px) 60vw, 100vw"
-            className="object-cover"
-          />
-          <div className="absolute inset-y-0 right-0 hidden w-1/2 bg-gradient-to-l from-terracotta-dark to-transparent lg:block" />
-        </div>
-        <div className="relative z-10 ml-auto flex w-full items-center lg:w-[42%]">
+      <section className="relative flex flex-col overflow-hidden bg-terracotta-dark lg:h-[calc(100vh-84px)] lg:min-h-[640px] lg:flex-row lg:items-center">
+        <div className="relative z-10 order-1 ml-auto flex w-full items-center lg:order-2 lg:w-[42%]">
           <div className="px-6 py-16 text-white sm:px-10 lg:px-16">
             <h2 className="text-4xl font-semibold sm:text-5xl">
               Function First{" "}
@@ -138,6 +128,16 @@ export default function HomePage() {
               No crowded salon. Just experienced, one-on-one care designed for your hair.
             </p>
           </div>
+        </div>
+        <div className="relative order-2 h-80 w-full sm:h-[28rem] lg:absolute lg:inset-y-0 lg:left-0 lg:order-1 lg:h-full lg:w-[58%]">
+          <Image
+            src={img("pexels-cottonbro-3993311.jpg")}
+            alt={altFor("pexels-cottonbro-3993311.jpg")}
+            fill
+            sizes="(min-width: 1024px) 60vw, 100vw"
+            className="object-cover"
+          />
+          <div className="absolute inset-y-0 right-0 hidden w-1/2 bg-gradient-to-l from-terracotta-dark to-transparent lg:block" />
         </div>
       </section>
 

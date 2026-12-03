@@ -191,10 +191,11 @@ export default function ServicesPage() {
           alt="Niki brushing her hair"
           fill
           sizes="100vw"
-          className="object-cover"
+          className="object-cover object-[75%_center] lg:object-center"
           fetchPriority="high"
           loading="eager"
         />
+        <div className="absolute inset-0 bg-cream/60 lg:bg-transparent" />
         <div className="relative mx-auto w-full max-w-7xl px-6 lg:px-10">
           <div className="max-w-md">
             <h1 className="flex flex-col">
