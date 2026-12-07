@@ -4,7 +4,7 @@ import type { NextRequest } from "next/server";
 // Netlify serves the same build on *.netlify.app and the final custom
 // domain. Keep the preview subdomain out of search results without
 // touching the production domain's indexing.
-export function proxy(request: NextRequest) {
+export function middleware(request: NextRequest) {
   const host = request.headers.get("host") ?? "";
   const response = NextResponse.next();
 
